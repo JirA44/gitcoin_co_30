@@ -1,3 +1,13 @@
+## Français
+
+Répertoire de mécanismes, applications, campagnes, recherches et études de cas sur le financement des biens publics dans l’écosystème Ethereum. Exemple : ajouter une ressource pertinente en suivant le format de contribution.
+
+## English
+
+A directory of funding mechanisms, apps, campaigns, research, and case studies for public-goods funding in the Ethereum ecosystem. Example: add a relevant resource using the contribution format.
+
+---
+
 # Gitcoin 30 - Public Goods Funding Directory
 
 A comprehensive directory of funding mechanisms, apps, campaigns, research, and case studies for public goods funding in the Ethereum ecosystem.
